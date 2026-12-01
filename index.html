@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dino Chronicles — explore prehistoric worlds, discover dinosaur history and test your knowledge.">
+  <title>Dino Chronicles | Journey Through Time</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-era="jurassic">
+  <div class="scroll-progress" id="progress"></div>
+  <div class="cursor-glow" id="glow"></div>
+
+  <header class="navbar" id="navbar">
+    <a class="brand" href="#home">DINO <span>CHRONICLES</span></a>
+    <nav>
+      <a href="#habitat">Explore</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+    <a class="nav-cta" href="#timeline">Begin journey <span>↗</span></a>
+  </header>
+
+  <main>
+    <!-- HERO / LIVING HABITAT -->
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">A JOURNEY 252 MILLION YEARS IN THE MAKING</p>
+        <h1 id="heroTitle">THE LOST<br><span>WORLD</span></h1>
+        <p class="hero-description">
+          Step into a world before ours. Explore ancient habitats,
+          travel through geological time, and discover the creatures
+          that shaped prehistoric life.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#habitat">Explore the eras <span>→</span></a>
+          <a class="button button-outline" href="#timeline">Discover history</a>
+        </div>
+        <div class="hero-meta">
+          <span>01 — 03</span>
+          <span>TRIASSIC · JURASSIC · CRETACEOUS</span>
+        </div>
+      </div>
+      <div class="hero-bottom">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro section-shell">
+      <div class="section-label">THE STORY OF ANCIENT LIFE</div>
+      <div class="intro-grid">
+        <h2>Earth was once<br>an entirely different <em>world.</em></h2>
+        <div>
+          <p>
+            Long before humans appeared, extraordinary creatures ruled
+            the land, skies and seas. Their world changed over millions
+            of years, shaped by climate, evolution and extinction.
+          </p>
+          <a class="text-link" href="#timeline">Travel through time <span>↗</span></a>
+        </div>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <strong>186M</strong>
+          <span>Years of dinosaur dominance</span>
+        </article>
+        <article class="stat-card">
+          <strong>3</strong>
+          <span>Major geological periods</span>
+        </article>
+        <article class="stat-card">
+          <strong>66M</strong>
+          <span>Years since the mass extinction</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- LIVING HABITAT -->
+    <section class="habitat section-shell" id="habitat">
+      <div class="section-heading">
+        <div>
+          <div class="section-label">01 / ENTER THE ANCIENT WORLD</div>
+          <h2>Choose your <em>era.</em></h2>
+        </div>
+        <p>Every age tells a different story.<br>Which world will you explore?</p>
+      </div>
+
+      <div class="era-tabs" role="tablist" aria-label="Geological eras">
+        <button class="era-tab" data-era="triassic" role="tab" aria-selected="false">01 Triassic</button>
+        <button class="era-tab active" data-era="jurassic" role="tab" aria-selected="true">02 Jurassic</button>
+        <button class="era-tab" data-era="cretaceous" role="tab" aria-selected="false">03 Cretaceous</button>
+      </div>
+
+      <div class="habitat-card" id="habitatCard">
+        <img id="eraImage"
+          src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1800&q=85"
+          alt="Dense prehistoric-style forest landscape">
+        <div class="habitat-shade"></div>
+        <div class="habitat-info">
+          <span class="habitat-period" id="eraYears">201 – 145 MILLION YEARS AGO</span>
+          <h3 id="eraName">The Jurassic</h3>
+          <p id="eraDescription">
+            A warm, green world filled with giant long-necked dinosaurs,
+            lush forests and towering conifers.
+          </p>
+          <div class="habitat-facts">
+            <span id="eraClimate">CLIMATE · WARM & HUMID</span>
+            <span id="eraPlants">LANDSCAPE · FERNS & CONIFERS</span>
+          </div>
+        </div>
+        <div class="habitat-number" id="eraNumber">02</div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="timeline-section section-shell" id="timeline">
+      <div class="section-heading">
+        <div>
+          <div class="section-label">02 / THE PASSAGE OF TIME</div>
+          <h2>A history written<br>in <em>millions of years.</em></h2>
+        </div>
+        <p>Follow the changing Earth through<br>three remarkable periods.</p>
+      </div>
+
+      <div class="timeline" id="timelineTrack">
+        <article class="timeline-item">
+          <div class="timeline-marker">01</div>
+          <div class="timeline-copy">
+            <span class="timeline-date">252 – 201 MILLION YEARS AGO</span>
+            <h3>The Triassic</h3>
+            <p>
+              Life recovered after a major extinction. The first dinosaurs
+              appeared on a planet dominated by one supercontinent, Pangaea.
+            </p>
+            <button class="timeline-link" data-era="triassic">Explore this era ↗</button>
+          </div>
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Dry prehistoric landscape">
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker">02</div>
+          <div class="timeline-copy">
+            <span class="timeline-date">201 – 145 MILLION YEARS AGO</span>
+            <h3>The Jurassic</h3>
+            <p>
+              Giant sauropods walked through lush forests. Theropods hunted
+              across a warmer world as dinosaurs became widespread.
+            </p>
+            <button class="timeline-link" data-era="jurassic">Explore this era ↗</button>
+          </div>
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=80" alt="Green forest landscape">
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker">03</div>
+          <div class="timeline-copy">
+            <span class="timeline-date">145 – 66 MILLION YEARS AGO</span>
+            <h3>The Cretaceous</h3>
+            <p>
+              Flowering plants spread across the planet. Famous dinosaurs
+              such as Tyrannosaurus rex lived before the end-Cretaceous extinction.
+            </p>
+            <button class="timeline-link" data-era="cretaceous">Explore this era ↗</button>
+          </div>
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="Ancient mountain and forest landscape">
+        </article>
+      </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="quiz-section section-shell" id="quiz">
+      <div class="section-label">03 / TEST YOUR KNOWLEDGE</div>
+      <div class="quiz-heading">
+        <h2>Dinosaur or <em>not?</em></h2>
+        <p>Not every prehistoric reptile was a dinosaur.<br>Can you tell the difference?</p>
+      </div>
+
+      <div class="quiz-card" id="quizCard">
+        <div id="quizPlay">
+          <div class="quiz-top">
+            <span id="questionCount">QUESTION 01 / 08</span>
+            <span> SCORE <strong id="score">0</strong></span>
+          </div>
+          <div class="quiz-progress"><span id="quizBar"></span></div>
+          <div class="creature-symbol" id="creatureSymbol">🦖</div>
+          <p class="quiz-prompt">Look at the creature. What is it?</p>
+          <h3 id="creatureName">Who am I?</h3>
+          <div class="quiz-actions">
+            <button class="button button-primary" id="yesButton">A dinosaur</button>
+            <button class="button button-outline" id="noButton">Not a dinosaur</button>
+          </div>
+          <p class="quiz-feedback" id="feedback" aria-live="polite"></p>
+          <button class="next-button" id="nextButton" hidden>Next creature →</button>
+        </div>
+
+        <div id="quizResult" hidden>
+          <div class="result-icon">✦</div>
+          <p class="section-label">YOUR FIELD REPORT</p>
+          <h3 id="resultRank">Curious Explorer</h3>
+          <p id="resultText"></p>
+          <button class="button button-primary" id="restartButton">Try again ↗</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home">DINO <span>CHRONICLES</span></a>
+    <p>AN IMMERSIVE JOURNEY THROUGH PREHISTORIC TIME</p>
+    <span>© 2026 DINO CHRONICLES</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
